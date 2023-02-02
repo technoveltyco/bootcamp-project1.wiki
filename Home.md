@@ -10,8 +10,6 @@
     - [Links](#links)
   - [Specifications](#specifications)
     - [APIs](#apis)
-    - [Tasks Done](#tasks-done)
-    - [Pending tasks](#pending-tasks)
     - [Built with](#built-with)
     - [Useful resources](#useful-resources)
 

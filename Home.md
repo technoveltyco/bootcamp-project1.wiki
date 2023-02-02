@@ -10,7 +10,7 @@
     - [The MVP (minimal viable product) concept](#the-mvp-minimal-viable-product-concept)
     - [Screenshot](#screenshot)
     - [Links](#links)
-  - [My process](#my-process)
+  - [Specifications](#specifications)
     - [APIs](#apis)
     - [Tasks Done](#tasks-done)
     - [Pending tasks](#pending-tasks)

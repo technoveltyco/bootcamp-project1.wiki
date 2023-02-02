@@ -7,8 +7,6 @@
 - [Project 1: Fakee-Commerce](#project-1-fakee-commerce)
   - [Table of contents](#table-of-contents)
   - [Overview](#overview)
-    - [The MVP (minimal viable product) concept](#the-mvp-minimal-viable-product-concept)
-    - [Screenshot](#screenshot)
     - [Links](#links)
   - [Specifications](#specifications)
     - [APIs](#apis)
@@ -22,22 +20,6 @@
 ## Overview
 
 *Fakee-Commerce* is the leading website offering the best fake shopping experience online.
-
-### The MVP (minimal viable product) concept
-
-Describe the MVP here
-
-### Screenshot
-
-![](./screenshot.jpg)
-
-Add a screenshot of your solution. The easiest way to do this is to use Firefox to view your project, right-click the page and select "Take a Screenshot". You can choose either a full-height screenshot or a cropped one based on how long the page is. If it's very long, it might be best to crop it.
-
-Alternatively, you can use a tool like [FireShot](https://getfireshot.com/) to take the screenshot. FireShot has a free option, so you don't need to purchase it.
-
-Then crop/optimize/edit your image however you like, add it to your project, and update the file path in the image above.
-
-**Note: Delete this note and the paragraphs above when you add your screenshot. If you prefer not to add a screenshot, feel free to remove this entire section.**
 
 ### Links
 
@@ -57,14 +39,20 @@ The website will use Mock-Up APIs for the back-end:
 - [Faker API](https://fakerapi.it/en) : For general fake data like companies, credit cards, addresses, etc.
 - [ExchangeRate API](https://www.exchangerate-api.com/docs/standard-requests) : for currency exchange.
 
-### Tasks Done
+### UX/UI Design
 
-- [Proof of concept demo using 3 different APIs]() 
+The UX/UI design will follow the specifications of the [High-converting e-commerce UI kit](https://www.figma.com/community/file/1192047659163071392) which defines a retail e-commerce website. The full theme is freely available in the Figma Community. 
 
-### Pending tasks
+Here there are the links to the Figma resources that are being considered in the implementation of the Fakee-Shop:
 
-- [Define the concept for an application that uses these APIs]()
-- Define the functional and technical requirements for implementing the application concept.
+- Full theme Figma copy: [The High-converting e-commerce UI kit](https://www.figma.com/file/FnvubxQA5jPzUX9Do2tr1a/High-converting-e-commerce-UI-kit-(Community)?node-id=1410%3A5648&t=IS3Y0sgcVNyf7aZK-1)
+  - [Homepage & category page](https://www.figma.com/file/FnvubxQA5jPzUX9Do2tr1a/High-converting-e-commerce-UI-kit-(Community)?node-id=2502%3A4038&t=IS3Y0sgcVNyf7aZK-1)
+  - [Product list page](https://www.figma.com/file/FnvubxQA5jPzUX9Do2tr1a/High-converting-e-commerce-UI-kit-(Community)?node-id=2587%3A6638&t=IS3Y0sgcVNyf7aZK-1)
+  - [Product details page](https://www.figma.com/file/FnvubxQA5jPzUX9Do2tr1a/High-converting-e-commerce-UI-kit-(Community)?node-id=2628%3A18776&t=IS3Y0sgcVNyf7aZK-1)
+  - [Product card](https://www.figma.com/file/FnvubxQA5jPzUX9Do2tr1a/High-converting-e-commerce-UI-kit-(Community)?node-id=2543%3A4678&t=IS3Y0sgcVNyf7aZK-1)
+  - [Search](https://www.figma.com/file/FnvubxQA5jPzUX9Do2tr1a/High-converting-e-commerce-UI-kit-(Community)?node-id=2502%3A4043&t=IS3Y0sgcVNyf7aZK-1)
+  - [Navigation](https://www.figma.com/file/FnvubxQA5jPzUX9Do2tr1a/High-converting-e-commerce-UI-kit-(Community)?node-id=2502%3A4044&t=IS3Y0sgcVNyf7aZK-1)
+  - [DESIGN SYSTEM](https://www.figma.com/file/FnvubxQA5jPzUX9Do2tr1a/High-converting-e-commerce-UI-kit-(Community)?node-id=1410%3A5648&t=IS3Y0sgcVNyf7aZK-1)
 
 ### Built with
 
@@ -72,10 +60,18 @@ The website will use Mock-Up APIs for the back-end:
 - CSS custom properties
 - Flexbox
 - CSS Grid
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Tailwind UI](https://tailwindui.com/)
 - Mobile-first workflow
+- Vanilla JavaScript
 
 ### Useful resources
 
+- Figma
+  - [High-converting e-commerce UI kit](https://www.figma.com/community/file/1192047659163071392)
+- Tailwind
+  - [Tailwind CSS Docs](https://tailwindcss.com/docs/installation)
+  - [Tailwind UI Docs](https://tailwindui.com/documentation)
 - Public APIs
   - [Public API Lists - GitHub](https://github.com/public-api-lists/public-api-lists) - Useful resource to choose free public APIs that can be used for Proof of Concept projects.
 - CSS Reset
